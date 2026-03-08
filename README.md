@@ -101,19 +101,6 @@ Install them using:
 ```
 pip install numpy scipy matplotlib scikit-learn
 ```
-
----
-
-## Project Structure
-
-```
-ovarian-cancer-detection
-│
-├── ovarianCancerDet.py
-├── README.md
-└── images
-```
-
 ---
 
 ## How to Run
@@ -135,8 +122,3 @@ Possible improvements include:
 - Testing deeper neural networks
 - Implementing the model using PyTorch or TensorFlow for comparison
 
----
-
-## Author
-
-Machine learning project for biomedical data classification using neural networks.
